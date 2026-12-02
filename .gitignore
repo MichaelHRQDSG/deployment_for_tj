@@ -7,3 +7,5 @@ environments/**/*.env
 **/*.env.bak*
 **/__pycache__/
 **/*.pyc
+
+*.bak.*
