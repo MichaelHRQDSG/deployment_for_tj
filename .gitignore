@@ -1,0 +1,9 @@
+releases/
+shared/
+backups/
+logs/
+environments/**/*.env
+!environments/**/*.env.example
+**/*.env.bak*
+**/__pycache__/
+**/*.pyc

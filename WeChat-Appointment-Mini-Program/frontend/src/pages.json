@@ -1,0 +1,863 @@
+{
+    "pages": [
+        {
+            "path": "pages/index/index",
+            "style": {
+                "navigationBarTitleText": "连心心理",
+                "navigationBarBackgroundColor": "#ffffff",
+                "navigationBarTextStyle": "black",
+                "backgroundColor": "#F7F5F2",
+                "navigationStyle": "custom"
+            }
+        },
+        {
+            "path": "pages/auth/login",
+            "style": {
+                "navigationBarTitleText": "登录注册",
+                "navigationBarBackgroundColor": "#3D5A4E",
+                "navigationBarTextStyle": "white",
+                "backgroundColor": "#3D5A4E",
+                "navigationStyle": "custom"
+            }
+        },
+        {
+            "path": "pages/auth/profile-setup",
+            "style": {
+                "navigationBarTitleText": "完善资料",
+                "navigationBarBackgroundColor": "#ffffff",
+                "navigationBarTextStyle": "black",
+                "backgroundColor": "#F7F5F2"
+            }
+        },
+        {
+            "path": "pages/auth/subscribe-guide",
+            "style": {
+                "navigationBarTitleText": "服务通知授权",
+                "navigationBarBackgroundColor": "#ffffff",
+                "navigationBarTextStyle": "black",
+                "backgroundColor": "#F7F5F2"
+            }
+        },
+        {
+            "path": "pages/tab-slot/index",
+            "style": {
+                "navigationBarTitleText": "预约记录",
+                "navigationBarBackgroundColor": "#ffffff",
+                "navigationBarTextStyle": "black",
+                "backgroundColor": "#F7F5F2"
+            }
+        },
+        {
+            "path": "pages/workbench/index",
+            "style": {
+                "navigationBarTitleText": "工作台",
+                "navigationBarBackgroundColor": "#ffffff",
+                "navigationBarTextStyle": "black",
+                "backgroundColor": "#F7F5F2"
+            }
+        },
+        {
+            "path": "pages/search/index",
+            "style": {
+                "navigationBarTitleText": "搜索",
+                "navigationBarBackgroundColor": "#ffffff",
+                "navigationBarTextStyle": "black"
+            }
+        },
+        {
+            "path": "pages/consultant/list",
+            "style": {
+                "navigationBarTitleText": "预约咨询师",
+                "navigationBarBackgroundColor": "#3D5A4E",
+                "navigationBarTextStyle": "white",
+                "navigationStyle": "custom",
+                "enablePullDownRefresh": true,
+                "backgroundTextStyle": "dark"
+            }
+        },
+        {
+            "path": "pages/consultant/detail",
+            "style": {
+                "navigationBarTitleText": "咨询师详情",
+                "navigationBarBackgroundColor": "#ffffff",
+                "navigationBarTextStyle": "black",
+                "navigationStyle": "custom",
+                "backgroundColor": "#F7F5F2"
+            }
+        },
+        {
+            "path": "pages/user/profile",
+            "style": {
+                "navigationBarTitleText": "个人中心",
+                "navigationBarBackgroundColor": "#ffffff",
+                "navigationBarTextStyle": "black"
+            }
+        },
+        {
+            "path": "pages/user/info",
+            "style": {
+                "navigationBarTitleText": "个人信息",
+                "navigationBarBackgroundColor": "#ffffff",
+                "navigationBarTextStyle": "black",
+                "backgroundColor": "#F7F5F2"
+            }
+        },
+        {
+            "path": "pages/user/subscribe-settings",
+            "style": {
+                "navigationBarTitleText": "服务通知设置",
+                "navigationBarBackgroundColor": "#ffffff",
+                "navigationBarTextStyle": "black",
+                "backgroundColor": "#F7F5F2"
+            }
+        },
+        {
+            "path": "pages/user/subscribe-manage",
+            "style": {
+                "navigationBarTitleText": "服务通知订阅",
+                "navigationBarBackgroundColor": "#ffffff",
+                "navigationBarTextStyle": "black",
+                "backgroundColor": "#F7F5F2"
+            }
+        },
+        {
+            "path": "pages/user/feedback",
+            "style": {
+                "navigationBarTitleText": "意见反馈",
+                "navigationBarBackgroundColor": "#ffffff",
+                "navigationBarTextStyle": "black",
+                "backgroundColor": "#F7F5F2"
+            }
+        },
+        {
+            "path": "pages/user/favorites",
+            "style": {
+                "navigationBarTitleText": "我的收藏",
+                "navigationBarBackgroundColor": "#ffffff",
+                "navigationBarTextStyle": "black"
+            }
+        },
+        {
+            "path": "pages/activity/list",
+            "style": {
+                "navigationBarTitleText": "活动招募",
+                "navigationBarBackgroundColor": "#ffffff",
+                "navigationBarTextStyle": "black"
+            }
+        },
+        {
+            "path": "pages/live/detail",
+            "style": {
+                "navigationBarTitleText": "直播预约",
+                "navigationBarBackgroundColor": "#ffffff",
+                "navigationBarTextStyle": "black",
+                "backgroundColor": "#F7F5F2"
+            }
+        },
+        {
+            "path": "pages/theme/index",
+            "style": {
+                "navigationBarTitleText": "主题月",
+                "navigationBarBackgroundColor": "#ffffff",
+                "navigationBarTextStyle": "black"
+            }
+        },
+        {
+            "path": "pages/test/index",
+            "style": {
+                "navigationBarTitleText": "心理测评",
+                "navigationBarBackgroundColor": "#3D5A4E",
+                "navigationBarTextStyle": "white"
+            }
+        },
+        {
+            "path": "pages/test/scale",
+            "style": {
+                "navigationBarTitleText": "量表测评",
+                "navigationBarBackgroundColor": "#ffffff",
+                "navigationBarTextStyle": "black"
+            }
+        },
+        {
+            "path": "pages/test/results",
+            "style": {
+                "navigationBarTitleText": "我的测评报告",
+                "navigationBarBackgroundColor": "#ffffff",
+                "navigationBarTextStyle": "black"
+            }
+        },
+        {
+            "path": "pages/test/result-detail",
+            "style": {
+                "navigationBarTitleText": "测评报告",
+                "navigationBarBackgroundColor": "#ffffff",
+                "navigationBarTextStyle": "black"
+            }
+        },
+        {
+            "path": "pages/test/webview",
+            "style": {
+                "navigationBarTitleText": "心理测评",
+                "navigationBarBackgroundColor": "#ffffff",
+                "navigationBarTextStyle": "black"
+            }
+        },
+        {
+            "path": "pages/test/api-test",
+            "style": {
+                "navigationBarTitleText": "API测试",
+                "navigationBarBackgroundColor": "#ffffff",
+                "navigationBarTextStyle": "black"
+            }
+        },
+        {
+            "path": "pages/article/detail",
+            "style": {
+                "navigationBarTitleText": "文章详情",
+                "navigationBarBackgroundColor": "#ffffff",
+                "navigationBarTextStyle": "black"
+            }
+        },
+        {
+            "path": "pages/legal/agreement",
+            "style": {
+                "navigationBarTitleText": "用户协议",
+                "navigationBarBackgroundColor": "#ffffff",
+                "navigationBarTextStyle": "black"
+            }
+        },
+        {
+            "path": "pages/legal/privacy",
+            "style": {
+                "navigationBarTitleText": "隐私政策",
+                "navigationBarBackgroundColor": "#ffffff",
+                "navigationBarTextStyle": "black"
+            }
+        },
+        {
+            "path": "pages/highlights/index",
+            "style": {
+                "navigationBarTitleText": "往期精华",
+                "navigationBarBackgroundColor": "#ffffff",
+                "navigationBarTextStyle": "black"
+            }
+        },
+        {
+            "path": "pages/about/index",
+            "style": {
+                "navigationBarTitleText": "品牌介绍",
+                "navigationBarBackgroundColor": "#ffffff",
+                "navigationBarTextStyle": "black",
+                "backgroundColor": "#F7F5F2"
+            }
+        },
+        {
+            "path": "pages/charity/index",
+            "style": {
+                "navigationBarTitleText": "公益咨询",
+                "navigationBarBackgroundColor": "#ffffff",
+                "navigationBarTextStyle": "black",
+                "backgroundColor": "#F7F5F2"
+            }
+        },
+        {
+            "path": "pages/guide/index",
+            "style": {
+                "navigationBarTitleText": "关于咨询",
+                "navigationBarBackgroundColor": "#ffffff",
+                "navigationBarTextStyle": "black",
+                "backgroundColor": "#F4F6F8"
+            }
+        },
+        {
+            "path": "pages/contact/index",
+            "style": {
+                "navigationBarTitleText": "联系我们",
+                "navigationBarBackgroundColor": "#ffffff",
+                "navigationBarTextStyle": "black"
+            }
+        },
+        {
+            "path": "pages/jixinli/index",
+            "style": {
+                "navigationBarTitleText": "济心理",
+                "navigationBarBackgroundColor": "#ffffff",
+                "navigationBarTextStyle": "black",
+                "backgroundColor": "#F7F5F2"
+            }
+        },
+        {
+            "path": "pages/content/detail",
+            "style": {
+                "navigationBarTitleText": "详情",
+                "navigationBarBackgroundColor": "#ffffff",
+                "navigationBarTextStyle": "black"
+            }
+        }
+    ],
+    "subPackages": [
+        {
+            "root": "pages/patient",
+            "name": "patient",
+            "pages": [
+                {
+                    "path": "orders/list",
+                    "style": {
+                        "navigationBarTitleText": "我的订单",
+                        "navigationBarBackgroundColor": "#ffffff",
+                        "navigationBarTextStyle": "black"
+                    }
+                },
+                {
+                    "path": "orders/detail",
+                    "style": {
+                        "navigationBarTitleText": "订单详情",
+                        "navigationBarBackgroundColor": "#ffffff",
+                        "navigationBarTextStyle": "black"
+                    }
+                },
+                {
+                    "path": "records/list",
+                    "style": {
+                        "navigationBarTitleText": "预约记录",
+                        "navigationBarBackgroundColor": "#ffffff",
+                        "navigationBarTextStyle": "black",
+                        "backgroundColor": "#F7F5F2"
+                    }
+                },
+                {
+                    "path": "refund-exemption/apply",
+                    "style": {
+                        "navigationBarTitleText": "申请退款",
+                        "navigationBarBackgroundColor": "#ffffff",
+                        "navigationBarTextStyle": "black"
+                    }
+                },
+                {
+                    "path": "consultation-feedback/index",
+                    "style": {
+                        "navigationBarTitleText": "咨询反馈",
+                        "navigationBarBackgroundColor": "#ffffff",
+                        "navigationBarTextStyle": "black"
+                    }
+                },
+                {
+                    "path": "registration/edit",
+                    "style": {
+                        "navigationBarTitleText": "心理登记表",
+                        "navigationBarBackgroundColor": "#ffffff",
+                        "navigationBarTextStyle": "black"
+                    }
+                },
+                {
+                    "path": "profile/edit",
+                    "style": {
+                        "navigationBarTitleText": "编辑资料",
+                        "navigationBarBackgroundColor": "#ffffff",
+                        "navigationBarTextStyle": "black",
+                        "backgroundColor": "#F7F5F2"
+                    }
+                },
+                {
+                    "path": "messages/index",
+                    "style": {
+                        "navigationBarTitleText": "我的消息",
+                        "navigationBarBackgroundColor": "#ffffff",
+                        "navigationBarTextStyle": "black",
+                        "backgroundColor": "#F7F5F2"
+                    }
+                },
+                {
+                    "path": "messages/detail",
+                    "style": {
+                        "navigationBarTitleText": "消息详情",
+                        "navigationBarBackgroundColor": "#ffffff",
+                        "navigationBarTextStyle": "black",
+                        "backgroundColor": "#F7F5F2"
+                    }
+                }
+            ]
+        },
+        {
+            "root": "pages/ops",
+            "name": "ops",
+            "pages": [
+                {
+                    "path": "index/index",
+                    "style": {
+                        "navigationBarTitleText": "管理工作台",
+                        "navigationBarBackgroundColor": "#3D5A4E",
+                        "navigationBarTextStyle": "white",
+                        "backgroundColor": "#F7F5F2",
+                        "navigationStyle": "custom"
+                    }
+                },
+                {
+                    "path": "dashboard/index",
+                    "style": {
+                        "navigationBarTitleText": "运营看板",
+                        "navigationBarBackgroundColor": "#ffffff",
+                        "navigationBarTextStyle": "black",
+                        "backgroundColor": "#F7F5F2"
+                    }
+                },
+                {
+                    "path": "admin/index",
+                    "style": {
+                        "navigationBarTitleText": "运营后台",
+                        "navigationBarBackgroundColor": "#ffffff",
+                        "navigationBarTextStyle": "black"
+                    }
+                },
+                {
+                    "path": "admin-roles/index",
+                    "style": {
+                        "navigationBarTitleText": "角色&权限绑定",
+                        "navigationBarBackgroundColor": "#ffffff",
+                        "navigationBarTextStyle": "black"
+                    }
+                },
+                {
+                    "path": "approvals/index",
+                    "style": {
+                        "navigationBarTitleText": "审批管理",
+                        "navigationBarBackgroundColor": "#3D5A4E",
+                        "navigationBarTextStyle": "white"
+                    }
+                },
+                {
+                    "path": "refund-exemptions/index",
+                    "style": {
+                        "navigationBarTitleText": "审批管理",
+                        "navigationBarBackgroundColor": "#ffffff",
+                        "navigationBarTextStyle": "black"
+                    }
+                },
+                {
+                    "path": "pricing/index",
+                    "style": {
+                        "navigationBarTitleText": "定价管理",
+                        "navigationBarBackgroundColor": "#3D5A4E",
+                        "navigationBarTextStyle": "white"
+                    }
+                },
+                {
+                    "path": "pricing/patients",
+                    "style": {
+                        "navigationBarTitleText": "个性化价格调整",
+                        "navigationBarBackgroundColor": "#3D5A4E",
+                        "navigationBarTextStyle": "white"
+                    }
+                },
+                {
+                    "path": "case-record-amendments/index",
+                    "style": {
+                        "navigationBarTitleText": "咨询记录修改审核",
+                        "navigationBarBackgroundColor": "#ffffff",
+                        "navigationBarTextStyle": "black"
+                    }
+                },
+                {
+                    "path": "leave-requests/index",
+                    "style": {
+                        "navigationBarTitleText": "审批管理",
+                        "navigationBarBackgroundColor": "#ffffff",
+                        "navigationBarTextStyle": "black"
+                    }
+                },
+                {
+                    "path": "case-records/index",
+                    "style": {
+                        "navigationBarTitleText": "咨询记录",
+                        "navigationBarBackgroundColor": "#3D5A4E",
+                        "navigationBarTextStyle": "white"
+                    }
+                },
+                {
+                    "path": "case-records/detail",
+                    "style": {
+                        "navigationBarTitleText": "咨询记录明细",
+                        "navigationBarBackgroundColor": "#ffffff",
+                        "navigationBarTextStyle": "black"
+                    }
+                },
+                {
+                    "path": "case-records/view",
+                    "style": {
+                        "navigationBarTitleText": "咨询记录详情",
+                        "navigationBarBackgroundColor": "#ffffff",
+                        "navigationBarTextStyle": "black"
+                    }
+                },
+                {
+                    "path": "patients/index",
+                    "style": {
+                        "navigationBarTitleText": "来访管理",
+                        "navigationBarBackgroundColor": "#3D5A4E",
+                        "navigationBarTextStyle": "white"
+                    }
+                },
+                {
+                    "path": "consultation-feedbacks/index",
+                    "style": {
+                        "navigationBarTitleText": "用户反馈",
+                        "navigationBarBackgroundColor": "#3D5A4E",
+                        "navigationBarTextStyle": "white"
+                    }
+                },
+                {
+                    "path": "users/index",
+                    "style": {
+                        "navigationBarTitleText": "用户管理",
+                        "navigationBarBackgroundColor": "#3D5A4E",
+                        "navigationBarTextStyle": "white"
+                    }
+                },
+                {
+                    "path": "counselors/detail",
+                    "style": {
+                        "navigationBarTitleText": "咨询师详情",
+                        "navigationBarBackgroundColor": "#ffffff",
+                        "navigationBarTextStyle": "black"
+                    }
+                },
+                {
+                    "path": "patients/detail",
+                    "style": {
+                        "navigationBarTitleText": "来访者详情",
+                        "navigationBarBackgroundColor": "#ffffff",
+                        "navigationBarTextStyle": "black"
+                    }
+                },
+                {
+                    "path": "system-settings/index",
+                    "style": {
+                        "navigationBarTitleText": "系统设置",
+                        "navigationBarBackgroundColor": "#3D5A4E",
+                        "navigationBarTextStyle": "white"
+                    }
+                },
+                {
+                    "path": "proxy-booking/index",
+                    "style": {
+                        "navigationBarTitleText": "代理预约",
+                        "navigationBarBackgroundColor": "#ffffff",
+                        "navigationBarTextStyle": "black"
+                    }
+                },
+                {
+                    "path": "schedules/index",
+                    "style": {
+                        "navigationBarTitleText": "排期情况",
+                        "navigationBarBackgroundColor": "#ffffff",
+                        "navigationBarTextStyle": "black"
+                    }
+                },
+                {
+                    "path": "schedules/detail",
+                    "style": {
+                        "navigationBarTitleText": "咨询师排期",
+                        "navigationBarBackgroundColor": "#ffffff",
+                        "navigationBarTextStyle": "black"
+                    }
+                },
+                {
+                    "path": "rooms/index",
+                    "style": {
+                        "navigationBarTitleText": "咨询室情况",
+                        "navigationBarBackgroundColor": "#ffffff",
+                        "navigationBarTextStyle": "black"
+                    }
+                },
+                {
+                    "path": "rooms/detail",
+                    "style": {
+                        "navigationBarTitleText": "咨询室详情",
+                        "navigationBarBackgroundColor": "#ffffff",
+                        "navigationBarTextStyle": "black"
+                    }
+                }
+            ]
+        },
+        {
+            "root": "pages/assistant",
+            "name": "assistant",
+            "pages": [
+                {
+                    "path": "workbench/index",
+                    "style": {
+                        "navigationBarTitleText": "助理工作台",
+                        "navigationBarBackgroundColor": "#3D5A4E",
+                        "navigationBarTextStyle": "white",
+                        "navigationStyle": "custom"
+                    }
+                },
+                {
+                    "path": "tasks/index",
+                    "style": {
+                        "navigationBarTitleText": "待处理任务",
+                        "navigationBarBackgroundColor": "#ffffff",
+                        "navigationBarTextStyle": "black"
+                    }
+                },
+                {
+                    "path": "risk/index",
+                    "style": {
+                        "navigationBarTitleText": "风险提醒",
+                        "navigationBarBackgroundColor": "#ffffff",
+                        "navigationBarTextStyle": "black"
+                    }
+                },
+                {
+                    "path": "schedule/index",
+                    "style": {
+                        "navigationBarTitleText": "排期协调",
+                        "navigationBarBackgroundColor": "#ffffff",
+                        "navigationBarTextStyle": "black"
+                    }
+                },
+                {
+                    "path": "contact/index",
+                    "style": {
+                        "navigationBarTitleText": "联系记录",
+                        "navigationBarBackgroundColor": "#ffffff",
+                        "navigationBarTextStyle": "black"
+                    }
+                }
+            ]
+        },
+        {
+            "root": "pages/consultation",
+            "name": "consultation",
+            "pages": [
+                {
+                    "path": "booking/create",
+                    "style": {
+                        "navigationBarTitleText": "预约咨询",
+                        "navigationBarBackgroundColor": "#ffffff",
+                        "navigationBarTextStyle": "black"
+                    }
+                },
+                {
+                    "path": "payment-result",
+                    "style": {
+                        "navigationBarTitleText": "支付结果",
+                        "navigationBarBackgroundColor": "#ffffff",
+                        "navigationBarTextStyle": "black"
+                    }
+                },
+                {
+                    "path": "agreement/xy1",
+                    "style": {
+                        "navigationBarTitleText": "咨询协议",
+                        "navigationBarBackgroundColor": "#ffffff",
+                        "navigationBarTextStyle": "black"
+                    }
+                },
+                {
+                    "path": "agreement/xy2",
+                    "style": {
+                        "navigationBarTitleText": "信息确认",
+                        "navigationBarBackgroundColor": "#ffffff",
+                        "navigationBarTextStyle": "black"
+                    }
+                }
+            ]
+        },
+        {
+            "root": "pages/admin-webview",
+            "name": "admin-webview",
+            "pages": [
+                {
+                    "path": "index",
+                    "style": {
+                        "navigationBarTitleText": "Web 重后台",
+                        "navigationBarBackgroundColor": "#1F2937",
+                        "navigationBarTextStyle": "white"
+                    }
+                }
+            ]
+        },
+        {
+            "root": "pages/counselor",
+            "name": "counselor",
+            "pages": [
+                {
+                    "path": "workbench/index",
+                    "style": {
+                        "navigationBarTitleText": "咨询师工作台",
+                        "navigationBarBackgroundColor": "#3D5A4E",
+                        "navigationBarTextStyle": "white",
+                        "navigationStyle": "custom"
+                    }
+                },
+                {
+                    "path": "leave-request/apply",
+                    "style": {
+                        "navigationBarTitleText": "请假申请",
+                        "navigationBarBackgroundColor": "#ffffff",
+                        "navigationBarTextStyle": "black"
+                    }
+                },
+                {
+                    "path": "schedule/index",
+                    "style": {
+                        "navigationBarTitleText": "排班管理",
+                        "navigationBarBackgroundColor": "#ffffff",
+                        "navigationBarTextStyle": "black"
+                    }
+                },
+                {
+                    "path": "consultations/index",
+                    "style": {
+                        "navigationBarTitleText": "咨询单",
+                        "navigationBarBackgroundColor": "#ffffff",
+                        "navigationBarTextStyle": "black"
+                    }
+                },
+                {
+                    "path": "case-record/edit",
+                    "style": {
+                        "navigationBarTitleText": "填写咨询记录",
+                        "navigationBarBackgroundColor": "#ffffff",
+                        "navigationBarTextStyle": "black"
+                    }
+                },
+                {
+                    "path": "case-record/view",
+                    "style": {
+                        "navigationBarTitleText": "咨询记录详情",
+                        "navigationBarBackgroundColor": "#ffffff",
+                        "navigationBarTextStyle": "black"
+                    }
+                },
+                {
+                    "path": "profile/edit",
+                    "style": {
+                        "navigationBarTitleText": "咨询师资料",
+                        "navigationBarBackgroundColor": "#ffffff",
+                        "navigationBarTextStyle": "black",
+                        "backgroundColor": "#F7F5F2"
+                    }
+                },
+                {
+                    "path": "stats/index",
+                    "style": {
+                        "navigationBarTitleText": "统计看板",
+                        "navigationBarBackgroundColor": "#ffffff",
+                        "navigationBarTextStyle": "black"
+                    }
+                },
+                {
+                    "path": "orders/list",
+                    "style": {
+                        "navigationBarTitleText": "我的订单",
+                        "navigationBarBackgroundColor": "#ffffff",
+                        "navigationBarTextStyle": "black",
+                        "backgroundColor": "#F7F5F2"
+                    }
+                }
+            ]
+        }
+    ],
+    "preloadRule": {
+        "pages/index/index": {
+            "network": "all",
+            "packages": ["patient"]
+        },
+        "pages/workbench/index": {
+            "network": "all",
+            "packages": ["ops", "counselor", "assistant"]
+        }
+    },
+    "globalStyle": {
+        "navigationBarTextStyle": "black",
+        "navigationBarTitleText": "连心心理",
+        "navigationBarBackgroundColor": "#ffffff",
+        "backgroundColor": "#F9FAFB",
+        "app-plus": {
+            "background": "#F9FAFB"
+        },
+        "mp-weixin": {
+            "enableShareAppMessage": true,
+            "enableShareTimeline": true
+        }
+    },
+    "tabBar": {
+        "color": "#A8A8A8",
+        "selectedColor": "#3D5A4E",
+        "borderStyle": "white",
+        "backgroundColor": "#ffffff",
+        "list": [
+            {
+                "pagePath": "pages/index/index",
+                "iconPath": "static/images-opt/bottom1.png",
+                "selectedIconPath": "static/images-opt/bottom1.png",
+                "text": "首页"
+            },
+            {
+                "pagePath": "pages/consultant/list",
+                "iconPath": "static/images-opt/bottom2.png",
+                "selectedIconPath": "static/images-opt/bottom2.png",
+                "text": "心理咨询"
+            },
+            {
+                "pagePath": "pages/tab-slot/index",
+                "iconPath": "static/images-opt/bottom3.png",
+                "selectedIconPath": "static/images-opt/bottom3.png",
+                "text": "预约记录"
+            },
+            {
+                "pagePath": "pages/user/profile",
+                "iconPath": "static/images-opt/bottom4.png",
+                "selectedIconPath": "static/images-opt/bottom4.png",
+                "text": "我的"
+            }
+        ]
+    },
+    "condition": {
+        "current": 0,
+        "list": [
+            {
+                "name": "首页",
+                "path": "pages/index/index"
+            },
+            {
+                "name": "登录注册",
+                "path": "pages/auth/login"
+            },
+            {
+                "name": "心理咨询",
+                "path": "pages/consultant/list"
+            },
+            {
+                "name": "预约记录",
+                "path": "pages/tab-slot/index"
+            },
+            {
+                "name": "搜索",
+                "path": "pages/search/index"
+            },
+            {
+                "name": "咨询师列表",
+                "path": "pages/consultant/list"
+            },
+            {
+                "name": "咨询师详情",
+                "path": "pages/consultant/detail"
+            },
+            {
+                "name": "预约创建",
+                "path": "pages/consultation/booking/create"
+            },
+            {
+                "name": "个人中心",
+                "path": "pages/user/profile"
+            },
+            {
+                "name": "我的订单",
+                "path": "pages/patient/orders/list"
+            }
+        ]
+    }
+}
