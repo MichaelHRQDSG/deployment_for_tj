@@ -7,8 +7,10 @@
 - `WeChat-Appointment-Mini-Program/`：该提交的源码
 - `bundles/wechat-appointment-dev.bundle`：同一提交的 Git 对象。部署脚本按这个 40 位 SHA 创建 `releases/<SHA>`，所以新机器必须用这个 bundle 恢复 Git，不能只拷贝源码目录
 - `environments/{dev,test,production}/`：compose、Dockerfile、Nginx 片段和发版脚本
-- `nginx/sites-available/`：现网 dev、test、production 的反代配置
+- `nginx/sites-available/`：现网 dev、test、production，以及中建企业站的反代配置
 - 各环境的 `*.env.example`：保留端口、域名、镜像和目录，密钥写成 `CHANGE_ME`
+- `EAP_project_site/zhongjian_site/`：广厦心安中建前端，提交 `f4695af221e43451f41725781d2ec597646786ef`
+- `systemd/zhongjian-eap-site@.service`：local、dev、test、prod 四个实例的服务单元
 
 不包含：数据库数据、上传文件、量表 JSON、微信支付证书，以及 `dev.env`、`test.env`、`production.env` 里的真实口令。目标仓库是公开的。
 
@@ -42,3 +44,20 @@ cd /data/mini_program/environments/dev
 test 用 `environments/test/test-compose.sh`。production 用 `environments/production/production-compose.sh`，空库第一次用 `bootstrap-production-db.sh`。
 
 从 dev 升到 test、再升到 production 时，用 `environments/test/promote-from-dev.sh` 和 `environments/production/promote-from-test.sh`。它们使用同一个 SHA，并按各自域名重新构建前端镜像。
+
+## 中建企业站
+
+源码在 `EAP_project_site/zhongjian_site`。四个环境的地址和端口在 `config/corp-env/.env.{local,dev,test,prod}`，里面没有口令。`node_modules` 和 `.next-*` 不在仓库里，需要在新机器上安装依赖并构建。
+
+systemd 使用 `/data/mini_program/runtime/node`。把 Node.js 22 装到这个路径，或改 `systemd/zhongjian-eap-site@.service` 里的 `PATH`。
+
+```bash
+cd /data/mini_program/EAP_project_site/zhongjian_site
+npm ci
+./scripts/corp-build.sh all
+sudo cp /data/mini_program/systemd/zhongjian-eap-site@.service /etc/systemd/system/
+sudo systemctl daemon-reload
+sudo systemctl enable --now zhongjian-eap-site@local zhongjian-eap-site@dev zhongjian-eap-site@test zhongjian-eap-site@prod
+```
+
+再启用 `nginx/sites-available/zhongjiansanju-eap`。只拉代码、不执行 `corp-build.sh`，页面不会更新。

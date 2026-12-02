@@ -67,7 +67,8 @@ cat <<EOF
 3. 准备数据目录：
    sudo ${REL}/deploy/scripts/prepare-data-dirs.sh --env-file ${BASE}/environments/dev/dev.env --apply
    对 test.env、production.env 各执行一次。
-4. 安装 nginx/sites-available 下的三个站点，以及 nginx/snippets/wechat-biz-domain-verify.conf，再申请证书。
+4. 安装 nginx/sites-available 下的站点，以及 nginx/snippets/wechat-biz-domain-verify.conf，再申请证书。
+   中建企业站还要安装 systemd/zhongjian-eap-site@.service，并在 EAP_project_site/zhongjian_site 执行 npm ci 和 ./scripts/corp-build.sh all。Node.js 22 放在 ${BASE}/runtime/node。
 5. 每个环境先启动数据库，再迁移，再构建应用。不要执行 docker compose down -v。
 
 dev：
